@@ -1,0 +1,29 @@
+Sira,Adet,Deger,Referanslar,Kilin/Footprint,Aciklama,Onerilen_Parca_No
+1,16,1.5A_PTC,"F10, F11, F12, F13, F14, F15, F16, F17, F2, F3, F4, F5, F6, F7, F8, F9",Fuse_1812_4532Metric,Kendini Sıfırlayan PTC Sigorta 1.5A Hold / 3A Trip (1812),Bourns MF-MSMF150/24
+2,16,100R,"R1, R10, R11, R12, R13, R14, R15, R16, R2, R3, R4, R5, R6, R7, R8, R9",R_0805_2012Metric,100 Ohm %1 0805 SMD Direnç (MOSFET Gate),RC0805FR-07100RL
+3,6,100nF,"C1, C10, C4, C7, C8, C9",C_0805_2012Metric,100 nF 25V X7R 0805 SMD Kapasitör,CL21B104KBCNNNC
+4,20,10k,"R17, R18, R19, R20, R21, R22, R23, R24, R25, R26, R27, R28, R29, R30, R31, R32, R35, R37, R38, R44",R_0805_2012Metric,10 kOhm %1 0805 SMD Direnç (Pull-Down / Pull-Up),RC0805FR-0710KL
+5,1,10k_HIZ,RV1,Potentiometer_Bourns_3296W_Vertical,10k Çok Turlu Trimpot (Basamak Hızı),Bourns 3296W-1-103LF
+6,1,10k_PARLAKLIK,RV3,Potentiometer_Bourns_3296W_Vertical,10k Çok Turlu Trimpot (Maks. Parlaklık),Bourns 3296W-1-103LF
+7,1,10k_SURE,RV2,Potentiometer_Bourns_3296W_Vertical,10k Çok Turlu Trimpot (Açık Kalma Süresi),Bourns 3296W-1-103LF
+8,2,10uF,"C2, C3",C_0805_2012Metric,10 uF 25V X5R 0805 SMD Kapasitör,CL21A106KAYNNNE
+9,1,12V_20A_IN,J17,TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,2-Pin 5.08mm Yüksek Akım Klemens (24A),Phoenix MKDS 3/2-5.08
+10,6,1k,"R33, R34, R36, R39, R40, R41",R_0805_2012Metric,1 kOhm %1 0805 SMD Direnç (LED / Sensör Seri),RC0805FR-071KL
+11,1,20A_ATO,F1,Fuseholder_Blade_ATO_Littelfuse_Pudenz_2_Pin,20A Oto Bıçak Sigorta + PCB Sigorta Yuvası,Littelfuse ATO 20A + 01780001
+12,2,4.7k,"R42, R43",R_0805_2012Metric,4.7 kOhm %1 0805 SMD Direnç (I2C Pull-Up),RC0805FR-074K7L
+13,2,470uF/25V,"C5, C6",CP_Radial_D10.0mm_P5.00mm,Elektrolitik Kondansatör 470uF 25V Low-ESR (D10xP5),Nichicon / Panasonic 470uF 25V
+14,1,ALT_IR_SENSOR,J18,"TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",3-Pin 5.08mm Klemens (Alt IR/PIR Sensör: +5V/SIG/GND),Phoenix MKDS 1.5/3-5.08
+15,16,AO3400A,"Q1, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9",SOT-23,Logic-Level N-MOSFET 30V 5.7A 26mOhm (SOT-23),Alpha & Omega AO3400A
+16,1,Arduino_Nano_v3,A1,Arduino_Nano,"Arduino Nano v3 (ATmega328P, 5V/16MHz) + 2x15 dişi header",A000005 / Klon CH340
+17,16,2-Pin 5.08mm Klemens,"J1, J10, J11, J12, J13, J14, J15, J16, J2, J3, J4, J5, J6, J7, J8, J9","TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",2-Pin 5.08mm Vidalı Klemens (CH1..CH16 LED Şerit Çıkışları),Phoenix MKDS 1.5/2-5.08
+18,1,KIRMIZI_ALT,D5,LED_0805_2012Metric,0805 Kırmızı LED (Alt Sensör Göstergesi),0805 Red LED
+19,1,KIRMIZI_UST,D6,LED_0805_2012Metric,0805 Kırmızı LED (Üst Sensör Göstergesi),0805 Red LED
+20,1,LDR_SENSOR,J20,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",2-Pin 5.08mm Klemens (Ortam Işığı LDR Sensör),Phoenix MKDS 1.5/2-5.08
+21,1,MAVI_DURUM,D4,LED_0805_2012Metric,0805 Mavi LED (Sistem Durum Göstergesi),0805 Blue LED
+22,1,MOD_TEST,SW1,SW_PUSH_6mm,6x6mm Tactile Push Buton (Mod / Kanal Test),Omron B3F-1000
+23,1,PCA9685PW,U1,TSSOP-28_4.4x9.7mm_P0.65mm,16-Kanal 12-bit I2C PWM LED Sürücü (TSSOP-28),"NXP PCA9685PW,118"
+24,1,R-78E5.0-0.5,U2,Converter_DCDC_RECOM_R-78E-0.5_THT,Anahtarlamalı Buck Regülatör 7-28V -> 5V 500mA,RECOM R-78E5.0-0.5
+25,1,SMBJ15A,D1,D_SMB,Tek Yönlü TVS Koruma Diyotu 15V 600W (SMB),Littelfuse SMBJ15A
+26,1,SS14,D2,D_SMA,Schottky Diyot 40V 1A Ters Besleme Koruması (SMA),ON Semi SS14
+27,1,UST_IR_SENSOR,J19,"TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",3-Pin 5.08mm Klemens (Üst IR/PIR Sensör: +5V/SIG/GND),Phoenix MKDS 1.5/3-5.08
+28,1,YESIL_5V,D3,LED_0805_2012Metric,0805 Yeşil LED (5V Güç Göstergesi),0805 Green LED
